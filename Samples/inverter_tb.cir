@@ -1,0 +1,6 @@
+.title KiCad schematic
+V2 /inverter/VDD GND DC 1 
+V1 /inverter/In GND PWL( 0 -1 50n -1 51n 0 97n 1 171n -1 200n -1 ) 
+M1 /inverter/Out /inverter/In /inverter/VDD /inverter/VDD pch l=1um w=6um
+M2 /inverter/Out /inverter/In GND GND nch l=1um w=2um
+.end
