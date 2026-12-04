@@ -1,0 +1,5 @@
+---
+target: inverter
+reference: lvs_work/inverter_reference.cir.txt
+netlist: C:/Users/seiji/KLayout/salt/OpenRule1um/Samples/inverter.cir
+schematic: C:/Users/seiji/KLayout/salt/OpenRule1um/Samples/inverter.cir
