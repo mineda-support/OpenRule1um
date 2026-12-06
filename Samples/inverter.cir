@@ -1,0 +1,4 @@
+.title KiCad schematic
+M2 /Out /In /VDD /VDD pch l=1um w=6um
+M1 /Out /In GND GND nch l=1um w=2um
+.end

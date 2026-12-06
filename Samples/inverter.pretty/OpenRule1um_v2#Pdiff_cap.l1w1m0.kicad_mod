@@ -1,0 +1,9 @@
+(footprint "OpenRule1um_v2#Pdiff_cap.l1w1m0"
+  (version 20240101)
+  (generator "KLayout_Ruby_Script")
+  (layer "F.Cu")
+  (descr "Generated automatically from KLayout PCell")
+  (fp_text reference "REF**" (at 0 -5) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "OpenRule1um_v2#Pdiff_cap.l1w1m0" (at 0 1) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_poly (pts (xy -4.0 -1.0) (xy 2.0 -1.0) (xy 2.0 0.0) (xy -4.0 0.0)) (stroke (width 0.05) (type solid)) (fill solid) (layer "B.Fab"))
+)
