@@ -146,7 +146,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 1.4,
+        "min_clearance": 1.0,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -158,10 +158,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 1.4,
-        "min_track_width": 1.8,
+        "min_through_hole_diameter": 1.0,
+        "min_track_width": 1.0,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 3.4,
+        "min_via_diameter": 1.0,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -211,7 +211,7 @@
       ],
       "track_widths": [
         0.0,
-        1.8,
+        1.0,
         3.0
       ],
       "tuning_pattern_settings": {
@@ -503,14 +503,14 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "LDO.kicad_pro",
+    "filename": "Adder.kicad_pro",
     "version": 3
   },
   "net_settings": {
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 1.0,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -521,7 +521,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 1.0,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -651,6 +651,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -658,17 +666,17 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "LDO.kicad_sch",
+        "filename": "Adder.kicad_sch",
         "name": "ルート",
-        "uuid": "1f8d2f78-78de-41b8-9f9a-9a420e4c2891"
+        "uuid": "13174896-f2aa-40a8-9830-b6cdfdc817c3"
       }
     ],
-    "used_designators": "R3",
+    "used_designators": "X1-6",
     "variants": []
   },
   "sheets": [
     [
-      "1f8d2f78-78de-41b8-9f9a-9a420e4c2891",
+      "13174896-f2aa-40a8-9830-b6cdfdc817c3",
       "ルート"
     ]
   ],
